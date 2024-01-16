@@ -7,8 +7,8 @@ It has come to my attention that we would like to make a game. I've made a few p
 
 So I thought about what we need to make a game. 
 So I want to make the game in Unity. (The other real competitor I see is Unreal)
- Reason One: I had one semester in South Korea
- Reason Two: C# is waaay easier. 
+* Reason One: I had one semester in South Korea
+* Reason Two: C# is waaay easier. 
 ## Skillset: 
 |Skill| Filip | Konsti | Natalie |
 | --- | --- | --- | --- |
@@ -25,4 +25,4 @@ So I want to make the game in Unity. (The other real competitor I see is Unreal)
 
 Rules: 
 If you push the wrong thing in master, Nati will kill you. 
-Good structure and docu is very important so please stick to it. If 
+Good structure and docu is very important so please stick to it.
