@@ -7,7 +7,9 @@ It has come to my attention that we would like to make a game. I've made a few p
 
 So I thought about what we need to make a game. 
 ## Skillset: 
-|Skill|bla|bla|bla|
+|Skill| Filip | Konsti | Natalie |
+| --- | --- | --- | --- |
+| Blender  | | | xd |
 
 
 
