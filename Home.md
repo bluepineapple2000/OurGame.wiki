@@ -24,5 +24,5 @@ So I want to make the game in Unity. (The other real competitor I see is Unreal)
 
 
 Rules: 
-If you push the wrong thing in master, Nati will kill you. 
+Don't ever push to master!!! \
 Good structure and docu is very important so please stick to it.
