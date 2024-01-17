@@ -7,6 +7,8 @@ So I want to make the game in Unity. (The other real competitor I see is Unreal)
 * Reason One: I had one semester in South Korea
 * Reason Two: C# is waaay easier. 
 
+The more People the better, so if you have other people interested, invite them. 
+
 I thought about what we need to make a game. 
 ## Skillset: 
 |Skill| Filip | Konsti | Natalie |
@@ -18,6 +20,10 @@ I thought about what we need to make a game.
 
 
 
-Rules: 
+Rules: \
 Don't ever push to master!!! \
 Good structure and docu is very important so please stick to it.
+
+# Further ideas
+
+GitHub might not be best VC solution. I do think I will sponsor UnityVCS when we need it. 
