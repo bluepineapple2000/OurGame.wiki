@@ -26,4 +26,7 @@ Good structure and docu is very important so please stick to it.
 
 # Further ideas
 
-GitHub might not be best VC solution. I do think I will sponsor UnityVCS when we need it. 
+GitHub might not be best VC solution. I do think I will sponsor UnityVCS when we need it. \
+
+Let's do Kanban Board. \
+| Backlog | To Do | Blocked | In Progress | In Review | Done |
